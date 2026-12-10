@@ -278,12 +278,12 @@
 			},
 			{
 				"CommonName":"DONSABINO",
-				"VersionCode":2114,
-				"VersionName":"2.11.4",
-				"BuildVersion":202604240352,
-				"DownloadURL":"https://github.com/yolovany/MozartMovilReleases/releases/download/2.11.4.2604240352/MozartMovil.Ver.2.11.4.Build.202604240352.apk",
-				"ReleasesNotesURL":"https://github.com/yolovany/MozartMovilReleases/releases/tag/2.11.4.2604240352",
-				"Size":26058168,
+				"VersionCode":31800,
+				"VersionName":"3.18.0",
+				"BuildVersion":202612100037,
+				"DownloadURL":"https://github.com/yolovany/MozartMovilReleases/releases/download/3.18.0.2612100037/MozartMovil.Ver.3.18.0.Build.202612100037.apk",
+				"ReleasesNotesURL":"https://github.com/yolovany/MozartMovilReleases/releases/tag/3.18.0.2612100037",
+				"Size":26511877,
 				"Companies":["DONSABINO"],
 				"MasterKey":"Mozart2010",
 				"Required":false
