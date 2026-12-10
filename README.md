@@ -6,27 +6,23 @@
 
 ---
 
-## 📥 Última Versión: 3.17.0 Build 202611241039
+## 📥 Última Versión: 3.18.0 Build 202612100037
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 24 de noviembre, 2026, 10:39 AM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.17.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.17.0.2611241039/MozartMovil.Ver.3.17.0.Build.202611241039.apk)
+*   **Fecha de lanzamiento:** 10 de diciembre, 2026, 12:37 AM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.18.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.18.0.2612100037/MozartMovil.Ver.3.18.0.Build.202612100037.apk)
 
-### ✨ Novedades Principales en la Versión 3.17.0
+### ✨ Novedades Principales en la Versión 3.18.0
 
-*   **🧾 Destajos: Tickets de Días Pasados Completos:** La tira y el ticket de un día anterior se piden al servidor, con todos los destajos del empleado en ese día.
-*   **📶 Destajos: Ticket de Ayer sin Conexión:** Se imprime lo de este equipo con su leyenda; con destajos sin enviar, se avisa antes de imprimir.
-*   **🌙 Turno Nocturno: Turno sin Cerrar:** La franja del menú de Campo lleva al cierre, y solo un usuario de empaque abre el turno.
-*   **⏰ Turno Nocturno: Cierre Tarde:** Se pregunta a qué hora terminó el turno, y lo registrado después y sin enviar pasa al día.
-*   **✍️ Mantenimientos: Firma del Cliente:** Con el parámetro activo, el ticket pide e imprime la firma y el nombre del cliente.
+*   **📷 Lector de Códigos: Perfil de DataWedge Automático:** En los equipos Zebra la aplicación crea y configura sola el perfil del lector al abrirse; ya no se configura a mano.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3170-build-202611241039).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3180-build-202612100037).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -38,6 +34,15 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.17.0 Build 202611241039 (24 de noviembre, 2026, 10:39 AM)
+*   **Novedades principales:**
+
+*   **🧾 Destajos: Tickets de Días Pasados Completos:** La tira y el ticket de un día anterior se piden al servidor, con todos los destajos del empleado en ese día.
+*   **📶 Destajos: Ticket de Ayer sin Conexión:** Se imprime lo de este equipo con su leyenda; con destajos sin enviar, se avisa antes de imprimir.
+*   **🌙 Turno Nocturno: Turno sin Cerrar:** La franja del menú de Campo lleva al cierre, y solo un usuario de empaque abre el turno.
+*   **⏰ Turno Nocturno: Cierre Tarde:** Se pregunta a qué hora terminó el turno, y lo registrado después y sin enviar pasa al día.
+*   **✍️ Mantenimientos: Firma del Cliente:** Con el parámetro activo, el ticket pide e imprime la firma y el nombre del cliente.
+
 ### Versión 3.16.2 Build 202611052142 (5 de noviembre, 2026, 9:42 PM)
 *   **Novedades principales:**
 
@@ -186,13 +191,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
     *   **🚀 Arranque: Transiciones Suaves y Validación dentro del Formulario:** Todo entra y sale en fundido, el anillo gira mientras trabaja, el inicio de sesión muestra cada paso (servidor, licencia con días restantes, usuario, configuración) y la despedida dice "Hasta pronto" antes de cerrar de verdad.
     *   **🛡️ Inicio de Sesión: Sin Conexión se Entra con la Información del Equipo:** Si el servidor no responde, la sesión arranca con las tablas locales; "Atrás" cierra la aplicación en lugar de reiniciarla en ciclo y el botón Ajustes de red aparece ante cualquier fallo.
     *   **🌐 Ajustes de Red: Teclado con Punto y Dos Puntos:** Al capturar la dirección del servidor el teclado numérico trae punto y dos puntos para el puerto, y cambia a texto si se escribe un dominio.
-
-### Versión 3.6.0 Build 202609171225 (17 de septiembre, 2026, 12:25 PM)
-*   **Novedades:**
-    *   **🚀 Arranque: Progreso Claro desde que Abre la Aplicación:** Una pantalla de marca muestra cada comprobación, explica cualquier condición que detenga el inicio y presenta la acción para resolverla; el inicio de sesión comparte la misma experiencia y muestra en qué etapa va la validación.
-    *   **🖨️ Impresoras: Configuración Bluetooth Guiada:** Una sola pantalla activa Bluetooth, busca, empareja, elige y prueba la impresora; cada equipo puede llevar un nombre propio para distinguir impresoras del mismo modelo.
-    *   **🔄 Sincronización: Envío y Catálogos con Seguimiento Detallado:** La aplicación muestra las etapas de conexión, envío, descarga y guardado, con el avance de cada tabla y un resumen al terminar; también está disponible en Tractocamión, Visita a cliente y Agenda.
-    *   **🌐 Conexión: Acceso Directo a Ajustes de Red:** Si no se pueden obtener los parámetros de la empresa, el aviso permite corregir las direcciones del servidor y volver a intentar sin quedar atrapado en el inicio de sesión.
 
 ## 📚 Documentación y Soporte
 
