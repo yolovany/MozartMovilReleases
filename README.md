@@ -6,23 +6,29 @@
 
 ---
 
-## 📥 Última Versión: 3.18.0 Build 202612100037
+## 📥 Última Versión: 3.19.0 Build 202612211836
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 10 de diciembre, 2026, 12:37 AM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.18.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.18.0.2612100037/MozartMovil.Ver.3.18.0.Build.202612100037.apk)
+*   **Fecha de lanzamiento:** 21 de diciembre, 2026, 6:36 PM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.19.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.19.0.2612211836/MozartMovil.Ver.3.19.0.Build.202612211836.apk)
 
-### ✨ Novedades Principales en la Versión 3.18.0
+### ✨ Novedades Principales en la Versión 3.19.0
 
-*   **📷 Lector de Códigos: Perfil de DataWedge Automático:** En los equipos Zebra la aplicación crea y configura sola el perfil del lector al abrirse; ya no se configura a mano.
+*   **💵 Destajos: Importes por Tramos:** Cada unidad se paga en el tramo que le toca según lo que el empleado lleva en el día, y al corregir o eliminar se recalcula lo demás.
+*   **🧾 Destajos: Tickets y Tira Iguales:** Dicen lo mismo impresos el día que se registran o después; incluir importes solo cambia el papel.
+*   **✏️ Destajos: Precio Escrito en el Móvil:** Se conserva todo el día aunque se descarguen catálogos.
+*   **🌙 Turno Nocturno: Madrugada en su Turno:** Descanso, Cierre de limpieza, Pase de lista, captura rápida y registro masivo cuentan en el turno que empezó la noche anterior.
+*   **📦 Almacén: Cantidades con Decimales:** Se leen igual en cualquier idioma del equipo.
+*   **📤 Envío: Empleados Rechazados:** Ya no detienen el resto del envío.
+*   **🛠️ Estabilidad:** Se corrigen cierres inesperados al abrir la aplicación y en Visita a cliente.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3180-build-202612100037).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3190-build-202612211836).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -34,6 +40,11 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.18.0 Build 202612100037 (10 de diciembre, 2026, 12:37 AM)
+*   **Novedades principales:**
+
+*   **📷 Lector de Códigos: Perfil de DataWedge Automático:** En los equipos Zebra la aplicación crea y configura sola el perfil del lector al abrirse; ya no se configura a mano.
+
 ### Versión 3.17.0 Build 202611241039 (24 de noviembre, 2026, 10:39 AM)
 *   **Novedades principales:**
 
@@ -184,13 +195,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
     *   **⏱️ Sincronización: Los Flujos Automáticos Corren de Corrido:** La sincronización tras una venta o un QR, el envío de datos de Tractocamión y las actualizaciones de catálogos de Tractocamión y Visita a cliente muestran el resultado un momento y se cierran solos, sin pedir Listo.
     *   **🔑 Captura de Datos en Campo: Entra Sola tras Actualizar Catálogos:** Al reiniciar después de cualquier actualización de catálogos, con credenciales recordadas la sesión inicia sin tocar Entrar y la pantalla aparece ya en "Iniciando sesión".
     *   **🎨 Diálogos Afinados:** Unidad de reparto en Tractocamión y autorización del supervisor en Agenda de ventas en ruta con el estilo de la aplicación.
-
-### Versión 3.7.0 Build 202609181809 (18 de septiembre, 2026, 6:09 PM)
-*   **Novedades:**
-    *   **🔄 Sincronización: Una Pregunta, una Lista y un Resultado Claro:** Actualizar catálogos y Enviar datos explican qué van a hacer, esperan Iniciar o Enviar, muestran una lista única con ✓ por renglón y cierran con un resultado grande; si algo falla, ✗ con Reintentar. Agenda, Visita a cliente y Tractocamión usan la misma ventana.
-    *   **🚀 Arranque: Transiciones Suaves y Validación dentro del Formulario:** Todo entra y sale en fundido, el anillo gira mientras trabaja, el inicio de sesión muestra cada paso (servidor, licencia con días restantes, usuario, configuración) y la despedida dice "Hasta pronto" antes de cerrar de verdad.
-    *   **🛡️ Inicio de Sesión: Sin Conexión se Entra con la Información del Equipo:** Si el servidor no responde, la sesión arranca con las tablas locales; "Atrás" cierra la aplicación en lugar de reiniciarla en ciclo y el botón Ajustes de red aparece ante cualquier fallo.
-    *   **🌐 Ajustes de Red: Teclado con Punto y Dos Puntos:** Al capturar la dirección del servidor el teclado numérico trae punto y dos puntos para el puerto, y cambia a texto si se escribe un dominio.
 
 ## 📚 Documentación y Soporte
 
