@@ -33,6 +33,20 @@
 			// IMPORTANTE:
 			// NO BORRAR NINGUNA EMPRESA PARA EVITAR FALLAS EN MOZARTMOVIL Y MOZARTWEBSERVICES.
 			{
+				"CommonName":"PILOTO 3.20.0",
+				"VersionCode":32000,
+				"VersionName":"3.20.0",
+				"BuildVersion":202612230029,
+				"DownloadURL":"https://github.com/yolovany/MozartMovilReleases/releases/download/3.20.0.2612230029/MozartMovil.Ver.3.20.0.Build.202612230029.apk",
+				"ReleasesNotesURL":"https://github.com/yolovany/MozartMovilReleases/releases/tag/3.20.0.2612230029",
+				"Size":26577796,
+				"EnableSimultaneousScanLock":false,
+				"Companies":["VEGEX","DONSABINO","MAGANA2016"],
+				"DevicesSerialNumbers":["23066524700346","26004524700225","R3CM40FT34A"],
+				"MasterKey":"Mozart2010",
+				"Required":false
+			},
+			{
 				"CommonName":"RANCHO NUEVO",
 				"VersionCode":246,
 				"VersionName":"2.4.6",
