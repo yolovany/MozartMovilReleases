@@ -6,29 +6,26 @@
 
 ---
 
-## 📥 Última Versión: 3.19.0 Build 202612211836
+## 📥 Última Versión: 3.20.0 Build 202612230029
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 21 de diciembre, 2026, 6:36 PM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.19.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.19.0.2612211836/MozartMovil.Ver.3.19.0.Build.202612211836.apk)
+*   **Fecha de lanzamiento:** 23 de diciembre, 2026, 12:29 AM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.20.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.20.0.2612230029/MozartMovil.Ver.3.20.0.Build.202612230029.apk)
 
-### ✨ Novedades Principales en la Versión 3.19.0
+### ✨ Novedades Principales en la Versión 3.20.0
 
-*   **💵 Destajos: Importes por Tramos:** Cada unidad se paga en el tramo que le toca según lo que el empleado lleva en el día, y al corregir o eliminar se recalcula lo demás.
-*   **🧾 Destajos: Tickets y Tira Iguales:** Dicen lo mismo impresos el día que se registran o después; incluir importes solo cambia el papel.
-*   **✏️ Destajos: Precio Escrito en el Móvil:** Se conserva todo el día aunque se descarguen catálogos.
-*   **🌙 Turno Nocturno: Madrugada en su Turno:** Descanso, Cierre de limpieza, Pase de lista, captura rápida y registro masivo cuentan en el turno que empezó la noche anterior.
-*   **📦 Almacén: Cantidades con Decimales:** Se leen igual en cualquier idioma del equipo.
-*   **📤 Envío: Empleados Rechazados:** Ya no detienen el resto del envío.
-*   **🛠️ Estabilidad:** Se corrigen cierres inesperados al abrir la aplicación y en Visita a cliente.
+*   **🪑 Destajos: Registrar Descansos:** El botón Descanso de la tarjeta del empleado abre una pantalla donde cada gafete guarda la salida y el regreso en el reloj checador, sin generar destajo.
+*   **⏱️ Destajos: Cierre Automático de Descansos:** Tras 5 minutos sin gafetes avisa, se cierra solo y enseña el resumen de los descansos registrados.
+*   **📊 Destajos: Lo que Lleva Hoy:** Cada gafete enseña la tarea y la cantidad registradas, y lo que el empleado lleva en el día por tarea.
+*   **🔐 Arranque: Primera Vez en un Equipo:** El equipo se verifica en la licencia por la dirección local o la externa; sin conexión, avisa y deja reintentar.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3190-build-202612211836).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3200-build-202612230029).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -40,6 +37,17 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.19.0 Build 202612211836 (21 de diciembre, 2026, 6:36 PM)
+*   **Novedades principales:**
+
+*   **💵 Destajos: Importes por Tramos:** Cada unidad se paga en el tramo que le toca según lo que el empleado lleva en el día, y al corregir o eliminar se recalcula lo demás.
+*   **🧾 Destajos: Tickets y Tira Iguales:** Dicen lo mismo impresos el día que se registran o después; incluir importes solo cambia el papel.
+*   **✏️ Destajos: Precio Escrito en el Móvil:** Se conserva todo el día aunque se descarguen catálogos.
+*   **🌙 Turno Nocturno: Madrugada en su Turno:** Descanso, Cierre de limpieza, Pase de lista, captura rápida y registro masivo cuentan en el turno que empezó la noche anterior.
+*   **📦 Almacén: Cantidades con Decimales:** Se leen igual en cualquier idioma del equipo.
+*   **📤 Envío: Empleados Rechazados:** Ya no detienen el resto del envío.
+*   **🛠️ Estabilidad:** Se corrigen cierres inesperados al abrir la aplicación y en Visita a cliente.
+
 ### Versión 3.18.0 Build 202612100037 (10 de diciembre, 2026, 12:37 AM)
 *   **Novedades principales:**
 
@@ -188,13 +196,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
     *   **🖨️ Impresión: Cada Copia Espera a que se Corte la Anterior:** Tras el original aparece "Arranca la tira y toca Continuar" y nada más sale hasta el toque; en Zebra la aplicación además le pregunta a la impresora si ya terminó. Se acabaron las copias pegadas en un mismo trozo de papel.
     *   **⏱️ Impresión: Margen para que la Impresora Despierte:** Al conectar se espera un momento antes de enviar, para que la primera copia no salga sólo con el pie; cada conexión y cada envío fallido quedan en el historial.
     *   **🛒 Visita a Cliente: Herramientas Siempre Regresa al Lector:** Cancelar Sincronizar, Enviar datos o Actualizar datos, o entrar a Ver versiones, ya no deja la pantalla del cliente sin botones ni forma de volver a la agenda.
-
-### Versión 3.7.1 Build 202609182230 (18 de septiembre, 2026, 10:30 PM)
-*   **Novedades:**
-    *   **🛡️ Sincronización: Una Descarga que no Termina ya no Detiene el Trabajo:** Antes de escribir catálogos se guarda una copia de la base; si la descarga se corta o falla al guardar, se restaura y el menú sigue funcionando con los catálogos anteriores. El fallo se muestra con Reintentar y Cerrar, y un aviso persiste una vez por sesión hasta que una descarga termine bien.
-    *   **⏱️ Sincronización: Los Flujos Automáticos Corren de Corrido:** La sincronización tras una venta o un QR, el envío de datos de Tractocamión y las actualizaciones de catálogos de Tractocamión y Visita a cliente muestran el resultado un momento y se cierran solos, sin pedir Listo.
-    *   **🔑 Captura de Datos en Campo: Entra Sola tras Actualizar Catálogos:** Al reiniciar después de cualquier actualización de catálogos, con credenciales recordadas la sesión inicia sin tocar Entrar y la pantalla aparece ya en "Iniciando sesión".
-    *   **🎨 Diálogos Afinados:** Unidad de reparto en Tractocamión y autorización del supervisor en Agenda de ventas en ruta con el estilo de la aplicación.
 
 ## 📚 Documentación y Soporte
 
