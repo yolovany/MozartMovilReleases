@@ -6,26 +6,24 @@
 
 ---
 
-## 📥 Última Versión: 3.21.0 Build 202612232325
+## 📥 Última Versión: 3.21.1 Build 202612240200
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 23 de diciembre, 2026, 11:25 PM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.21.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.21.0.2612232325/MozartMovil.Ver.3.21.0.Build.202612232325.apk)
+*   **Fecha de lanzamiento:** 24 de diciembre, 2026, 2:00 AM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.21.1**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.21.1.2612240200/MozartMovil.Ver.3.21.1.Build.202612240200.apk)
 
-### ✨ Novedades Principales en la Versión 3.21.0
+### ✨ Novedades Principales en la Versión 3.21.1
 
-*   **🪑 Destajos: Descanso con su Destajo:** Cada descanso guarda, además de la salida y el regreso, un destajo de la tarea de descanso en precio 0, para que coincidan destajos y tiempos. No suma en los totales.
-*   **🧾 Destajos: Resumen de Descansos más Claro:** Dice por qué se cerró, cuántas personas salieron y la hora de salida y de regreso de cada una.
-*   **🎫 Destajos: Descansos en el Ticket:** Un renglón con el total del día, en vez de solo el primero.
-*   **🗑️ Destajos: Eliminar un Descanso:** Se quitan juntos el destajo y sus tiempos, mientras no se haya enviado ningún tiempo del empleado ese día.
+*   **🪑 Destajos: Descansos en Android 5.1:** La aplicación ya no se cierra al registrar un descanso en equipos con Android 5.1.
+*   **⬆️ Actualización: Desde Versiones 2.x:** Se conservan los destajos y los tiempos que no se han enviado. Las versiones anteriores a la 2.6.3 no reciben el aviso y se actualizan desde el enlace de descarga.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3210-build-202612232325).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3211-build-202612240200).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -37,6 +35,14 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.21.0 Build 202612232325 (23 de diciembre, 2026, 11:25 PM)
+*   **Novedades principales:**
+
+*   **🪑 Destajos: Descanso con su Destajo:** Cada descanso guarda, además de la salida y el regreso, un destajo de la tarea de descanso en precio 0, para que coincidan destajos y tiempos. No suma en los totales.
+*   **🧾 Destajos: Resumen de Descansos más Claro:** Dice por qué se cerró, cuántas personas salieron y la hora de salida y de regreso de cada una.
+*   **🎫 Destajos: Descansos en el Ticket:** Un renglón con el total del día, en vez de solo el primero.
+*   **🗑️ Destajos: Eliminar un Descanso:** Se quitan juntos el destajo y sus tiempos, mientras no se haya enviado ningún tiempo del empleado ese día.
+
 ### Versión 3.20.0 Build 202612230029 (23 de diciembre, 2026, 12:29 AM)
 *   **Novedades principales:**
 
@@ -189,15 +195,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
     *   **🪪 Registrar Destajos: La Tarjeta no Pierde el Último Destajo:** Al despertar la pantalla, tras imprimir o tras un rechazo, la tarjeta vuelve a mostrar quién fue el último registrado y a qué hora, en vez de "Listo para escanear". Se corrigió un orden de eventos que dejaba títulos viejos y la pantalla azul sin trabajar.
     *   **🔄 Registrar Destajos: Anillo de "Trabajando" que sí se Ve:** Un anillo blanco gira alrededor del ícono, separado del círculo, mientras registra, imprime o verifica la impresora; en un rechazo se apaga y la tarjeta vuelve a blanco.
     *   **✅ Calidad: Registrar Destajos Verificado contra la Versión Anterior:** 36 escenarios se ejecutan automáticamente en el equipo real y se comparan con la versión previa a la modernización: mismas filas, diálogos, avisos y tickets.
-
-### Versión 3.8.1 Build 202609191523 (19 de septiembre, 2026, 3:23 PM)
-*   **Novedades:**
-    *   **🧾 Registrar Destajos: Tarjeta de Estado en vez del Mensaje "Registrando":** Bajo el campo de lectura una tarjeta dice en qué va: azul con anillo mientras registra, ✓ verde con el nombre del empleado, hora y ficha al terminar, ✗ si se rechazó; las lecturas seguidas se ven como número grande. Mismo flujo, validaciones y sonidos de siempre; mientras está azul no entran toques ni un segundo escaneo.
-    *   **🗂️ Registrar Destajos: Cabecera y Configuración en Tarjetas:** La barra muestra "Registrar destajos" con fecha y hora; la configuración va en tarjetas con la clave como chip, el nombre en oración, la tarea destacada y un lápiz en las filas que se editan con toque largo.
-    *   **💬 Diálogos con el Tema:** Rechazos con ilustración, captura de cantidad, código de rastreo, lote, precio y equivalencia, ticket por empleado e intercambios usan el título y los márgenes del tema en vez de la franja azul, también fuera de destajos (reloj checador, pase de lista, tractocamión, mantenimientos).
-    *   **⚡ Impresión: La Copia Sale sin Esperar Reconexión ni Drenado:** Entre copias la conexión se queda abierta y el drenado se descuenta conforme pasa; la pausa entre copias es manual en todas las impresoras, incluida Zebra.
-    *   **🔁 Impresión: REIMPRIMIR desde la Venta Vuelve a Imprimir:** Recarga lo que salió en la última tanda antes de imprimir; antes no hacía nada.
-    *   **🛒 Visita a Cliente: Sin Caídas al Volver de Reimpresiones:** ACEPTAR en el lector NFC/QR ya no tumba la aplicación y una sincronía que termina con la pantalla cerrada no falla.
 
 ## 📚 Documentación y Soporte
 
