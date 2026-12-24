@@ -6,24 +6,25 @@
 
 ---
 
-## 📥 Última Versión: 3.21.1 Build 202612240200
+## 📥 Última Versión: 3.22.0 Build 202612241323
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 24 de diciembre, 2026, 2:00 AM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.21.1**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.21.1.2612240200/MozartMovil.Ver.3.21.1.Build.202612240200.apk)
+*   **Fecha de lanzamiento:** 24 de diciembre, 2026, 1:23 PM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.22.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.22.0.2612241323/MozartMovil.Ver.3.22.0.Build.202612241323.apk)
 
-### ✨ Novedades Principales en la Versión 3.21.1
+### ✨ Novedades Principales en la Versión 3.22.0
 
-*   **🪑 Destajos: Descansos en Android 5.1:** La aplicación ya no se cierra al registrar un descanso en equipos con Android 5.1.
-*   **⬆️ Actualización: Desde Versiones 2.x:** Se conservan los destajos y los tiempos que no se han enviado. Las versiones anteriores a la 2.6.3 no reciben el aviso y se actualizan desde el enlace de descarga.
+*   **🔎 Destajos: Cambiar Datos sin Salir:** El botón Cambiar deja buscar y elegir otra tarea, rancho, etapa, producto o centro de costos desde Registrar destajos.
+*   **📱 General: Pantallas Chicas:** En lectores de pantalla chica, la entrada, el menú de campo, Registrar destajos, los descansos y el reloj aprovechan mejor el espacio.
+*   **💵 Ventas en Ruta: Gastos en el Corte:** Los gastos de la entrega de efectivo llegan completos al corte de ventas al cerrar el día.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3211-build-202612240200).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3220-build-202612241323).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -35,6 +36,12 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.21.1 Build 202612240200 (24 de diciembre, 2026, 2:00 AM)
+*   **Novedades principales:**
+
+*   **🪑 Destajos: Descansos en Android 5.1:** La aplicación ya no se cierra al registrar un descanso en equipos con Android 5.1.
+*   **⬆️ Actualización: Desde Versiones 2.x:** Se conservan los destajos y los tiempos que no se han enviado. Las versiones anteriores a la 2.6.3 no reciben el aviso y se actualizan desde el enlace de descarga.
+
 ### Versión 3.21.0 Build 202612232325 (23 de diciembre, 2026, 11:25 PM)
 *   **Novedades principales:**
 
@@ -188,13 +195,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 *   **📱 Licencia: Cambio de Dispositivo con el PIN de la Empresa:** Desde el menú se pide el PIN de confirmación que tiene soporte, igual que desde el inicio de sesión.
 
 
-
-### Versión 3.8.2 Build 202609212217 (21 de septiembre, 2026, 10:17 PM)
-*   **Novedades:**
-    *   **🛡️ Registrar Destajos: Si un Destajo no se Puede Guardar, la Aplicación lo Dice:** Alerta, vibración, aviso "Error: al insertar localmente" y tarjeta con ✗ "Destajo no registrado" cuando la base local rechaza el registro; antes la pantalla volvía al reposo como si nada. Borrar el parcial sin red ya no falla.
-    *   **🪪 Registrar Destajos: La Tarjeta no Pierde el Último Destajo:** Al despertar la pantalla, tras imprimir o tras un rechazo, la tarjeta vuelve a mostrar quién fue el último registrado y a qué hora, en vez de "Listo para escanear". Se corrigió un orden de eventos que dejaba títulos viejos y la pantalla azul sin trabajar.
-    *   **🔄 Registrar Destajos: Anillo de "Trabajando" que sí se Ve:** Un anillo blanco gira alrededor del ícono, separado del círculo, mientras registra, imprime o verifica la impresora; en un rechazo se apaga y la tarjeta vuelve a blanco.
-    *   **✅ Calidad: Registrar Destajos Verificado contra la Versión Anterior:** 36 escenarios se ejecutan automáticamente en el equipo real y se comparan con la versión previa a la modernización: mismas filas, diálogos, avisos y tickets.
 
 ## 📚 Documentación y Soporte
 
