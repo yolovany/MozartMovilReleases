@@ -33,12 +33,12 @@
 			// IMPORTANTE:
 			// NO BORRAR NINGUNA EMPRESA PARA EVITAR FALLAS EN MOZARTMOVIL Y MOZARTWEBSERVICES.
 			{
-				"CommonName":"PILOTO 3.21.0",
-				"VersionCode":32100,
-				"VersionName":"3.21.0",
-				"BuildVersion":202612232325,
-				"DownloadURL":"https://github.com/yolovany/MozartMovilReleases/releases/download/3.21.0.2612232325/MozartMovil.Ver.3.21.0.Build.202612232325.apk",
-				"ReleasesNotesURL":"https://github.com/yolovany/MozartMovilReleases/releases/tag/3.21.0.2612232325",
+				"CommonName":"PILOTO 3.21.1",
+				"VersionCode":32110,
+				"VersionName":"3.21.1",
+				"BuildVersion":202612240200,
+				"DownloadURL":"https://github.com/yolovany/MozartMovilReleases/releases/download/3.21.1.2612240200/MozartMovil.Ver.3.21.1.Build.202612240200.apk",
+				"ReleasesNotesURL":"https://github.com/yolovany/MozartMovilReleases/releases/tag/3.21.1.2612240200",
 				"Size":26590166,
 				"EnableSimultaneousScanLock":false,
 				"Companies":["VEGEX","DONSABINO","MAGANA2016"],
