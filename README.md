@@ -6,26 +6,26 @@
 
 ---
 
-## 📥 Última Versión: 3.20.0 Build 202612230029
+## 📥 Última Versión: 3.21.0 Build 202612232325
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 23 de diciembre, 2026, 12:29 AM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.20.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.20.0.2612230029/MozartMovil.Ver.3.20.0.Build.202612230029.apk)
+*   **Fecha de lanzamiento:** 23 de diciembre, 2026, 11:25 PM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.21.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.21.0.2612232325/MozartMovil.Ver.3.21.0.Build.202612232325.apk)
 
-### ✨ Novedades Principales en la Versión 3.20.0
+### ✨ Novedades Principales en la Versión 3.21.0
 
-*   **🪑 Destajos: Registrar Descansos:** El botón Descanso de la tarjeta del empleado abre una pantalla donde cada gafete guarda la salida y el regreso en el reloj checador, sin generar destajo.
-*   **⏱️ Destajos: Cierre Automático de Descansos:** Tras 5 minutos sin gafetes avisa, se cierra solo y enseña el resumen de los descansos registrados.
-*   **📊 Destajos: Lo que Lleva Hoy:** Cada gafete enseña la tarea y la cantidad registradas, y lo que el empleado lleva en el día por tarea.
-*   **🔐 Arranque: Primera Vez en un Equipo:** El equipo se verifica en la licencia por la dirección local o la externa; sin conexión, avisa y deja reintentar.
+*   **🪑 Destajos: Descanso con su Destajo:** Cada descanso guarda, además de la salida y el regreso, un destajo de la tarea de descanso en precio 0, para que coincidan destajos y tiempos. No suma en los totales.
+*   **🧾 Destajos: Resumen de Descansos más Claro:** Dice por qué se cerró, cuántas personas salieron y la hora de salida y de regreso de cada una.
+*   **🎫 Destajos: Descansos en el Ticket:** Un renglón con el total del día, en vez de solo el primero.
+*   **🗑️ Destajos: Eliminar un Descanso:** Se quitan juntos el destajo y sus tiempos, mientras no se haya enviado ningún tiempo del empleado ese día.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3200-build-202612230029).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3210-build-202612232325).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -37,6 +37,14 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.20.0 Build 202612230029 (23 de diciembre, 2026, 12:29 AM)
+*   **Novedades principales:**
+
+*   **🪑 Destajos: Registrar Descansos:** El botón Descanso de la tarjeta del empleado abre una pantalla donde cada gafete guarda la salida y el regreso en el reloj checador, sin generar destajo.
+*   **⏱️ Destajos: Cierre Automático de Descansos:** Tras 5 minutos sin gafetes avisa, se cierra solo y enseña el resumen de los descansos registrados.
+*   **📊 Destajos: Lo que Lleva Hoy:** Cada gafete enseña la tarea y la cantidad registradas, y lo que el empleado lleva en el día por tarea.
+*   **🔐 Arranque: Primera Vez en un Equipo:** El equipo se verifica en la licencia por la dirección local o la externa; sin conexión, avisa y deja reintentar.
+
 ### Versión 3.19.0 Build 202612211836 (21 de diciembre, 2026, 6:36 PM)
 *   **Novedades principales:**
 
@@ -190,12 +198,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
     *   **⚡ Impresión: La Copia Sale sin Esperar Reconexión ni Drenado:** Entre copias la conexión se queda abierta y el drenado se descuenta conforme pasa; la pausa entre copias es manual en todas las impresoras, incluida Zebra.
     *   **🔁 Impresión: REIMPRIMIR desde la Venta Vuelve a Imprimir:** Recarga lo que salió en la última tanda antes de imprimir; antes no hacía nada.
     *   **🛒 Visita a Cliente: Sin Caídas al Volver de Reimpresiones:** ACEPTAR en el lector NFC/QR ya no tumba la aplicación y una sincronía que termina con la pantalla cerrada no falla.
-
-### Versión 3.8.0 Build 202609191109 (19 de septiembre, 2026, 11:09 AM)
-*   **Novedades:**
-    *   **🖨️ Impresión: Cada Copia Espera a que se Corte la Anterior:** Tras el original aparece "Arranca la tira y toca Continuar" y nada más sale hasta el toque; en Zebra la aplicación además le pregunta a la impresora si ya terminó. Se acabaron las copias pegadas en un mismo trozo de papel.
-    *   **⏱️ Impresión: Margen para que la Impresora Despierte:** Al conectar se espera un momento antes de enviar, para que la primera copia no salga sólo con el pie; cada conexión y cada envío fallido quedan en el historial.
-    *   **🛒 Visita a Cliente: Herramientas Siempre Regresa al Lector:** Cancelar Sincronizar, Enviar datos o Actualizar datos, o entrar a Ver versiones, ya no deja la pantalla del cliente sin botones ni forma de volver a la agenda.
 
 ## 📚 Documentación y Soporte
 
