@@ -6,25 +6,28 @@
 
 ---
 
-## 📥 Última Versión: 3.23.0 Build 202612241709
+## 📥 Última Versión: 3.24.0 Build 202612251500
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 24 de diciembre, 2026, 5:09 PM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.23.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.23.0.2612241709/MozartMovil.Ver.3.23.0.Build.202612241709.apk)
+*   **Fecha de lanzamiento:** 25 de diciembre, 2026, 3:00 PM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.24.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.24.0.2612251500/MozartMovil.Ver.3.24.0.Build.202612251500.apk)
 
-### ✨ Novedades Principales en la Versión 3.23.0
+### ✨ Novedades Principales en la Versión 3.24.0
 
-*   **🪑 Destajos: A Quién le Toca Descanso:** El botón Descanso muestra cuántos ya cumplieron 2 h 30 min trabajando, y la lista dice a quién le toca y cuántos descansos lleva cada quien en el día.
-*   **💵 Ventas en Ruta: Entrega de Efectivo:** El recibo dice los gastos, los cheques posfechados en dólares se convierten bien, se avisa si no se pudo imprimir y lo capturado ya no se pierde.
-*   **🌱 Centros de Costos: Tarea Correcta:** Al guardar se conserva la tarea elegida aunque la lista esté filtrada.
+*   **🎨 General: Diseño Nuevo en Toda la Aplicación:** Todas las pantallas se ven igual que Registrar destajos, más claras en equipos de pantalla chica, con los mismos campos, orden y botones.
+*   **🌱 Campo: Resúmenes, Historial y Centros de Costos:** Total del día a la vista, búsqueda por nombre, número o gafete, y cada dato se elige en su propia lista.
+*   **⏱️ Tiempos: Último Movimiento de Cada Empleado:** Antes de guardar se dice a quién no se le registrará y por qué.
+*   **🚚 Ventas en Ruta: Visita a Cliente más Directa:** Un solo botón dice qué sigue y por cuánto, y el supervisor ve todas las cargas al autorizar.
+*   **🛡️ Rondines: Ronda por Sucursal y Horario:** Dice qué puntos faltan, permite novedades con foto y se envía solo. Requiere activarse en Mozart.
+*   **📦 Almacén: Requisiciones y Pallets:** Se conserva el proveedor elegido y se puede dar salida a pallets sin número de viaje.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3230-build-202612241709).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3240-build-202612251500).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -36,6 +39,13 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.23.0 Build 202612241709 (24 de diciembre, 2026, 5:09 PM)
+*   **Novedades principales:**
+
+*   **🪑 Destajos: A Quién le Toca Descanso:** El botón Descanso muestra cuántos ya cumplieron 2 h 30 min trabajando, y la lista dice a quién le toca y cuántos descansos lleva cada quien en el día.
+*   **💵 Ventas en Ruta: Entrega de Efectivo:** El recibo dice los gastos, los cheques posfechados en dólares se convierten bien, se avisa si no se pudo imprimir y lo capturado ya no se pierde.
+*   **🌱 Centros de Costos: Tarea Correcta:** Al guardar se conserva la tarea elegida aunque la lista esté filtrada.
+
 ### Versión 3.22.0 Build 202612241323 (24 de diciembre, 2026, 1:23 PM)
 *   **Novedades principales:**
 
@@ -181,14 +191,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 *   **🛡️ Control de Almacén: Devoluciones que Confirman la Ubicación:** Si no se puede confirmar que el lugar está libre, avisa y permite reintentar en vez de devolver la barrica encima de otra.
 *   **🖨️ Impresión: Papel de 80 mm Corregido:** En visita a cliente, el total de venta y el recibo de cobranza caben en el papel; acumulados, destajos y reloj checador salen con el ancho correcto.
 *   **📐 Configuración: Pantalla a Todo lo Ancho:** La configuración aprovecha todo el ancho del equipo.
-
-### Versión 3.10.0 Build 202609301414 (30 de septiembre, 2026, 2:14 PM)
-*   **Novedades principales:**
-
-*   **🏷️ Control de Almacén: Confirmaciones por Pasos:** La entrada muestra barricas registradas y pendientes, avanza con una palomita por cada confirmación y evita salir mientras trabaja.
-*   **🔁 Control de Almacén: Reintentar sin Perder el Proceso:** Si no hay lugares libres, el aviso explica qué ocurre y permite reintentar sin cerrar ni reiniciar la operación.
-*   **⚖️ Control de Almacén: Peso de la Orden Actual:** Patio y cuarto frío calculan el peso por barrica con los kilos y barricas pendientes de la orden abierta.
-*   **🖨️ Impresión: Impresora de 80 mm:** Se elige en Configuración y aprovecha el papel completo en visita a cliente, reimpresiones, entrega de efectivo, mantenimiento y tractocamión.
 
 ## 📚 Documentación y Soporte
 
