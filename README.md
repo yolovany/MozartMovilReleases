@@ -6,25 +6,25 @@
 
 ---
 
-## 📥 Última Versión: 3.22.0 Build 202612241323
+## 📥 Última Versión: 3.23.0 Build 202612241709
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 24 de diciembre, 2026, 1:23 PM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.22.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.22.0.2612241323/MozartMovil.Ver.3.22.0.Build.202612241323.apk)
+*   **Fecha de lanzamiento:** 24 de diciembre, 2026, 5:09 PM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.23.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.23.0.2612241709/MozartMovil.Ver.3.23.0.Build.202612241709.apk)
 
-### ✨ Novedades Principales en la Versión 3.22.0
+### ✨ Novedades Principales en la Versión 3.23.0
 
-*   **🔎 Destajos: Cambiar Datos sin Salir:** El botón Cambiar deja buscar y elegir otra tarea, rancho, etapa, producto o centro de costos desde Registrar destajos.
-*   **📱 General: Pantallas Chicas:** En lectores de pantalla chica, la entrada, el menú de campo, Registrar destajos, los descansos y el reloj aprovechan mejor el espacio.
-*   **💵 Ventas en Ruta: Gastos en el Corte:** Los gastos de la entrega de efectivo llegan completos al corte de ventas al cerrar el día.
+*   **🪑 Destajos: A Quién le Toca Descanso:** El botón Descanso muestra cuántos ya cumplieron 2 h 30 min trabajando, y la lista dice a quién le toca y cuántos descansos lleva cada quien en el día.
+*   **💵 Ventas en Ruta: Entrega de Efectivo:** El recibo dice los gastos, los cheques posfechados en dólares se convierten bien, se avisa si no se pudo imprimir y lo capturado ya no se pierde.
+*   **🌱 Centros de Costos: Tarea Correcta:** Al guardar se conserva la tarea elegida aunque la lista esté filtrada.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3220-build-202612241323).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3230-build-202612241709).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -36,6 +36,13 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.22.0 Build 202612241323 (24 de diciembre, 2026, 1:23 PM)
+*   **Novedades principales:**
+
+*   **🔎 Destajos: Cambiar Datos sin Salir:** El botón Cambiar deja buscar y elegir otra tarea, rancho, etapa, producto o centro de costos desde Registrar destajos.
+*   **📱 General: Pantallas Chicas:** En lectores de pantalla chica, la entrada, el menú de campo, Registrar destajos, los descansos y el reloj aprovechan mejor el espacio.
+*   **💵 Ventas en Ruta: Gastos en el Corte:** Los gastos de la entrega de efectivo llegan completos al corte de ventas al cerrar el día.
+
 ### Versión 3.21.1 Build 202612240200 (24 de diciembre, 2026, 2:00 AM)
 *   **Novedades principales:**
 
@@ -182,19 +189,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 *   **🔁 Control de Almacén: Reintentar sin Perder el Proceso:** Si no hay lugares libres, el aviso explica qué ocurre y permite reintentar sin cerrar ni reiniciar la operación.
 *   **⚖️ Control de Almacén: Peso de la Orden Actual:** Patio y cuarto frío calculan el peso por barrica con los kilos y barricas pendientes de la orden abierta.
 *   **🖨️ Impresión: Impresora de 80 mm:** Se elige en Configuración y aprovecha el papel completo en visita a cliente, reimpresiones, entrega de efectivo, mantenimiento y tractocamión.
-
-### Versión 3.9.0 Build 202609240009 (24 de septiembre, 2026, 12:09 AM)
-*   **Novedades principales:**
-
-*   **📡 Conexión: La Red de la Planta sólo se Usa cuando se Está en Ella:** Con datos, sin red o en un hotspot de teléfono se va directo a la dirección externa; en otra Wi-Fi se prueba la de la planta una vez y se recuerda. Fuera de la planta el inicio de sesión bajó de 39 a 9 segundos y los catálogos de 130 a 39.
-*   **🔌 Conexión: Sin Internet ya no se Queda "Preparando MozartMovil":** Con datos sin saldo o Wi-Fi sin salida, el arranque bajó de casi 2 minutos a menos de 10 segundos; la búsqueda de versión no lo detiene más de 8 segundos.
-*   **🚀 Arranque: Inicio y Sesión más Rápidos:** Sin las pausas intencionales, el arranque es unos 3 segundos más rápido y el inicio de sesión unos 5.
-*   **📋 Conexión: Listas Completas Fuera de la Red:** Entradas a patio y cuarto frío, salidas de recepción, reservación y traspasos ya no muestran "Sin órdenes de producción" cuando el servidor sí responde por la dirección externa.
-*   **🔖 Control de Almacén: Patio y Cuarto Frío Guardan el QR Impreso:** El código de la etiqueta queda en la entrada, como en producto en proceso, para rastrear cada barrica o pallet.
-*   **🔤 Ventas en Ruta: Claves de Pedido con Letras:** Venta, lector y reposición las aceptan sin reiniciarse; el código de autorización no distingue mayúsculas.
-*   **📱 Licencia: Cambio de Dispositivo con el PIN de la Empresa:** Desde el menú se pide el PIN de confirmación que tiene soporte, igual que desde el inicio de sesión.
-
-
 
 ## 📚 Documentación y Soporte
 
