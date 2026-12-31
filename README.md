@@ -6,28 +6,27 @@
 
 ---
 
-## 📥 Última Versión: 3.24.0 Build 202612251500
+## 📥 Última Versión: 3.24.1 Build 202612310607
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 25 de diciembre, 2026, 3:00 PM
-*   **Enlace de descarga:** [**Descargar MozartMovil 3.24.0**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.24.0.2612251500/MozartMovil.Ver.3.24.0.Build.202612251500.apk)
+*   **Fecha de lanzamiento:** 31 de diciembre, 2026, 6:07 AM
+*   **Enlace de descarga:** [**Descargar MozartMovil 3.24.1**](https://github.com/yolovany/MozartMovilReleases/releases/download/3.24.1.2612310607/MozartMovil.Ver.3.24.1.Build.202612310607.apk)
 
-### ✨ Novedades Principales en la Versión 3.24.0
+### ✨ Novedades Principales en la Versión 3.24.1
 
-*   **🎨 General: Diseño Nuevo en Toda la Aplicación:** Todas las pantallas se ven igual que Registrar destajos, más claras en equipos de pantalla chica, con los mismos campos, orden y botones.
-*   **🌱 Campo: Resúmenes, Historial y Centros de Costos:** Total del día a la vista, búsqueda por nombre, número o gafete, y cada dato se elige en su propia lista.
-*   **⏱️ Tiempos: Último Movimiento de Cada Empleado:** Antes de guardar se dice a quién no se le registrará y por qué.
-*   **🚚 Ventas en Ruta: Visita a Cliente más Directa:** Un solo botón dice qué sigue y por cuánto, y el supervisor ve todas las cargas al autorizar.
-*   **🛡️ Rondines: Ronda por Sucursal y Horario:** Dice qué puntos faltan, permite novedades con foto y se envía solo. Requiere activarse en Mozart.
-*   **📦 Almacén: Requisiciones y Pallets:** Se conserva el proveedor elegido y se puede dar salida a pallets sin número de viaje.
+*   **🛠️ General: La Aplicación ya no se Cierra:** Un error imprevisto avisa y regresa a la pantalla anterior; precios con «.», letras, listas vacías o la red cortada ya no la cierran, y las ventanas de espera ya no se quedan para siempre.
+*   **💾 General: Información del Equipo a Salvo:** Al abrir ya no se borra la base de un equipo que llevaba dos días o más sin usarse.
+*   **🌱 Campo: Hora, Tareas y Descansos:** La hora correcta en Centros de costos y Seleccionar empleados, se puede quitar la tarea o el puesto, y eliminar un descanso ya no abre otro destajo.
+*   **🚚 Ventas en Ruta: Sin Faltantes Falsos:** Cambiar la cantidad de un producto ya no marca faltante por los demás, y un equipo de ventas con usuario de Tractocamión ya actualiza catálogos.
+*   **📦 Almacén: Salir sin Guardar:** Las pantallas que dejaban atrapado ya permiten salir, y el envío de material separa el lote de la cantidad.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3240-build-202612251500).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-3241-build-202612310607).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -39,6 +38,16 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 3.24.0 Build 202612251500 (25 de diciembre, 2026, 3:00 PM)
+*   **Novedades principales:**
+
+*   **🎨 General: Diseño Nuevo en Toda la Aplicación:** Todas las pantallas se ven igual que Registrar destajos, más claras en equipos de pantalla chica, con los mismos campos, orden y botones.
+*   **🌱 Campo: Resúmenes, Historial y Centros de Costos:** Total del día a la vista, búsqueda por nombre, número o gafete, y cada dato se elige en su propia lista.
+*   **⏱️ Tiempos: Último Movimiento de Cada Empleado:** Antes de guardar se dice a quién no se le registrará y por qué.
+*   **🚚 Ventas en Ruta: Visita a Cliente más Directa:** Un solo botón dice qué sigue y por cuánto, y el supervisor ve todas las cargas al autorizar.
+*   **🛡️ Rondines: Ronda por Sucursal y Horario:** Dice qué puntos faltan, permite novedades con foto y se envía solo. Requiere activarse en Mozart.
+*   **📦 Almacén: Requisiciones y Pallets:** Se conserva el proveedor elegido y se puede dar salida a pallets sin número de viaje.
+
 ### Versión 3.23.0 Build 202612241709 (24 de diciembre, 2026, 5:09 PM)
 *   **Novedades principales:**
 
@@ -184,13 +193,6 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 *   **🔎 Control de Almacén: Qué Produce la Orden:** La confirmación del traspaso a producción dice qué produce la orden elegida.
 *   **🛡️ Control de Almacén: Traspasos sin Registros a Medias:** Si un traspaso o una devolución no se termina de registrar, se borra lo grabado y se ofrece Reintentar.
 *   **🖨️ Impresión: Impresora de 80 mm Conserva su Modelo:** El modelo elegido a mano ya no regresa al anterior al cambiar de impresora y queda ligado a su equipo Bluetooth.
-
-### Versión 3.10.1 Build 202610021459 (2 de octubre, 2026, 2:59 PM)
-*   **Novedades principales:**
-
-*   **🛡️ Control de Almacén: Devoluciones que Confirman la Ubicación:** Si no se puede confirmar que el lugar está libre, avisa y permite reintentar en vez de devolver la barrica encima de otra.
-*   **🖨️ Impresión: Papel de 80 mm Corregido:** En visita a cliente, el total de venta y el recibo de cobranza caben en el papel; acumulados, destajos y reloj checador salen con el ancho correcto.
-*   **📐 Configuración: Pantalla a Todo lo Ancho:** La configuración aprovecha todo el ancho del equipo.
 
 ## 📚 Documentación y Soporte
 
